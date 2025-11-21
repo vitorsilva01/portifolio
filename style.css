@@ -1,0 +1,172 @@
+/* =====================
+   CONFIG GERAL
+===================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #4191db;
+    color: #ffffff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Títulos */
+.site-title, .section-title {
+    font-family: "Playfair Display", serif;
+}
+
+/* =====================
+   FORMAS DECORATIVAS
+===================== */
+
+.shape {
+    position: fixed;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(15, 92, 143, 0.705);
+    backdrop-filter: blur(12px);
+    animation: float 6s infinite ease-in-out alternate;
+    z-index: -1;
+}
+
+.shape-left { top: -60px; left: -60px; }
+.shape-right { top: -40px; right: -60px; animation-delay: 1.5s; }
+
+@keyframes float {
+    from { transform: translateY(0) scale(1); }
+    to { transform: translateY(20px) scale(1.1); }
+}
+
+/* =====================
+   CABEÇALHO NOVO
+===================== */
+
+.header {
+    padding: 80px 20px 50px;
+}
+
+.header-content {
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+}
+
+.site-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* =====================
+   INTRODUÇÃO
+===================== */
+
+.intro {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* =====================
+   TABS
+===================== */
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 40px 0;
+}
+
+.tab {
+    padding: 10px 20px;
+    border: none;
+    background: #1a1a1a;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab:hover { background: #ffffff20; }
+.tab.active { background: #ffffff40; font-weight: 600; }
+
+/* =====================
+   CONTEÚDO DAS REDAÇÕES
+===================== */
+
+.content {
+    display: none;
+    animation: fade 0.6s ease;
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    max-width: 800px;
+    margin: auto;
+}
+
+.content.active { display: block; }
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================
+   AGRADECIMENTO
+===================== */
+
+.agradecimento {
+    margin-top: 80px;
+    max-width: 700px;
+    line-height: 1.6;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.9;
+}
+
+/* =====================
+   FOOTER
+===================== */
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.8;
+    margin-top: 80px;
+    position: relative;
+}
+
+.footer-anim {
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+    animation: footerGlow 3s infinite;
+}
+
+@keyframes footerGlow {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
+
+/* =====================
+   RESPONSIVO
+===================== */
+
+@media (max-width: 768px) {
+    .site-title { font-size: 2.2rem; }
+}
